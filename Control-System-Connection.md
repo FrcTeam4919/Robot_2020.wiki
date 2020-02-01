@@ -10,7 +10,7 @@
 | 4             | color wheel          | Victor SPX 1x         | Bane Bots 775Pro 64:1  | 134A (347W) 28.9166667 |
 | 5 (off 1 PWM) | shooter              | Victor SPX 1x         | CIM 2x                 | 131A (337W) 28.083     |
 | 5 (off 1 PWM) | ball catcher         | Victor SPX 1x         | PGM 1x                 |                        |
-| 6             | convener belt        |                       |                        |                        |
+| 6             | conveyor belt        | 2 motor controllers   | 2 separate motors      |                        |
 
 # Pneumatics
 | PCM | Function (what for) | Solenoid Type | Cylinder Size | Pressure | Volume |
