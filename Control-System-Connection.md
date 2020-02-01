@@ -6,7 +6,7 @@
 | 1 (off 1 PWM) | left drive train     |                       | CIM                    | 131 (337W) 28.083      |
 | 1 (off 1 PWM) | left drive train     |                       | CIM                    | 131A (337W) 28.083     |
 | 2             | winch                | Victor SPX 1x         | AndyMark Red line 1x   |                        |
-| 3             | hook                 | Victor SPX 1x         | ?                      |                        |
+| 3             | tower                | Victor SPX 1x         | ?                      |                        |
 | 4             | color wheel          | Victor SPX 1x         | Bane Bots 775Pro 64:1  | 134A (347W) 28.9166667 |
 | 5 (off 1 PWM) | shooter              | Victor SPX 1x         | CIM 2x                 | 131A (337W) 28.083     |
 | 5 (off 1 PWM) | intake               | Victor SPX 1x         | ?                      |                        |
