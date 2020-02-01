@@ -13,3 +13,13 @@
 | 6             | ball catcher         |                       |                        |                        |
 
 # Pneumatics
+| PCM | Function (what for) | Solenoid Type | Cylinder Size | Pressure | Volume |
+|-----|---------------------|---------------|---------------|----------|--------|
+| 0   | Gear shifter        | 24V, double   |               | 60       |        |
+| 1   | deploy ball catcher | 24V, double   |               | 60       |        |
+| 2   | deploy spinner      | 24V, double   |               | 60       |        |
+| 3   |                     |               |               |          |        |
+| 4   |                     |               |               |          |        |
+| 5   |                     |               |               |          |        |
+| 6   |                     |               |               |          |        |
+| 7   |                     |               |               |          |        |
