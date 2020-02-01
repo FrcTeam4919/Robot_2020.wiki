@@ -1,20 +1,20 @@
 
 - Drive Train
 	- WestCoastTankDrive
-	- 2 motor controllers
+	- 2 motor controllers (Victor SPX)
  	- possible gear shifter
 - Winch Motor
-	- 1 motor controller
+	- 1 motor controller (Victor SPX)
 - Tower Motor
-	- 1 motor controller
+	- 1 motor controller (Victor SPX)
 - Shooter
-	- 1 motor controller
+	- 1 motor controller (Victor SPX)
 - Ball Catcher
-	- 1 motor controller
+	- 1 motor controller (Victor SPX)
 - Deploy Ball Catcher
 	- 1 solenoid
 - Conveyor Belt
-	- 2 motor controllers
+	- 2 motor controllers (Victor SPX)
 - Deploy Spinner
 	- 1 solenoid
 - Spin Spinner
