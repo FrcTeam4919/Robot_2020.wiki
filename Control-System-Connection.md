@@ -13,6 +13,8 @@
 | 6             | ball catcher         |                       | PGM 1x                 |                        |
 | 7             | conveyor belt        |                       |                        |                        |
 | 8             | conveyor belt 2      |                       |                        |                        |
+| 9             |                      | Talon SR              |                        |                        |
+| 10            |                      | Talon SR              |                        |                        |
 
 # Pneumatics
 | PCM | Function (what for) | Solenoid Type | Cylinder Size | Pressure | Volume |
