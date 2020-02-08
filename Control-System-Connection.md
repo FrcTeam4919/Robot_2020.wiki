@@ -1,18 +1,18 @@
 # PWM
 | PWM           | Functions (what for) | motor controller type | Motor type             | Current                   |
 |---------------|----------------------|-----------------------|------------------------|---------------------------|
-| 0 (off 1PWM)  | right drive train RDRV1   | Victor SPX            | CIM                    | 131A (337W) 28.083 40A    |
-| 0 (off 1 PWM) | right drive train RDRV2   | Victor SPX            | CIM                    | 131A (337W) 28.083 40A    |
-| 1 (off 1 PWM) | left drive train  LDRV1   | Victor SPX            | CIM                    | 131 (337W) 28.083  40A    |
-| 1 (off 1 PWM) | left drive train  LDRV2   | Victor SPX            | CIM                    | 131A (337W) 28.083 40A    |
-| 2             | winch             WNCH   | Victor SPX            | AndyMark Red line 1x   |          40A              |
-| 3             | tower arm         TWR    | Victor SPX            | ?                      |           20A             |
-| 4             | color wheel       CLR    | Victor SPX            | Bane Bots 775Pro 64:1  | 134A (347W) 28.9166667 40A|
-| 5 (off 1 PWM) | shooter           SHO1   | Victor SPX            | CIM                    | 131A (337W) 28.083 40A    |
-| 5 (off 1 PWM) | shooter           SHO2   | Victor SPX            | CIM                    |   40A                     |
-| 6             | ball catcher      BALL   |      Talon SR         | PGM 1x                 |   20A fuse                |
-| 7             | conveyor belt     BLT1   |      Talon SR         |                        |     20A                   |
-| 8             | conveyor belt 2   BLT2   |      Talon SR         |                        |        20A                |
+| 0 (off 1PWM)  | Right drive train RDRV1   | Victor SPX            | CIM                    | 131A (337W) 28.083 40A    |
+| 0 (off 1 PWM) | Right drive train RDRV2   | Victor SPX            | CIM                    | 131A (337W) 28.083 40A    |
+| 1 (off 1 PWM) | Left drive train  LDRV1   | Victor SPX            | CIM                    | 131 (337W) 28.083  40A    |
+| 1 (off 1 PWM) | Left drive train  LDRV2   | Victor SPX            | CIM                    | 131A (337W) 28.083 40A    |
+| 2             | Winch             WNCH   | Victor SPX            | AndyMark Red line 1x   |          40A              |
+| 3             | Tower arm         TWR    | Victor SPX            | ?                      |           20A             |
+| 4             | Color Wheel       CLR    | Victor SPX            | Bane Bots 775Pro 64:1  | 134A (347W) 28.9166667 40A|
+| 5 (off 1 PWM) | Shooter           SHO1   | Victor SPX            | CIM                    | 131A (337W) 28.083 40A    |
+| 5 (off 1 PWM) | Shooter           SHO2   | Victor SPX            | CIM                    |   40A                     |
+| 6             | Ball Catcher      BALL   |      Talon SR         | PGM 1x                 |   20A fuse                |
+| 7             | Conveyor Belt 1   BLT1   |      Talon SR         |                        |     20A                   |
+| 8             | Conveyor Belt 2   BLT2   |      Talon SR         |                        |        20A                |
 | 9             |                         |                       |                        |                           |
 | 10            |                      |                       |                        |                           |
  
