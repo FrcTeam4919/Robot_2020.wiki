@@ -19,7 +19,7 @@
 # Pneumatics
 | PCM | Function (what for) | Solenoid Type | Cylinder Size | Pressure | Volume |
 |-----|---------------------|---------------|---------------|----------|--------|
-| 0   | Gear shiftier       | 12V, double   |               | 60       |        |
+| 0   | Gear shiftier       | 12V, double   |               | 40       |        |
 | 1   | deploy ball catcher | 12V, double   |               | 60       |        |
 | 2   | deploy ball catcher | 12V, double   |               | 60       |        |
 | 3   |                     |               |               |          |        |
