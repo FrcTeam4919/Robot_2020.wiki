@@ -28,15 +28,15 @@
 | 6   |                     |               |               |          |        |
 
 # Control System Components List
-| Compoent        | Weight | Length   | Width    | Height           | Bolt Size                  |
-|-----------------|--------|----------|----------|------------------|----------------------------|
-| Robo Rio        |        | 6 5/8 in | 6 1/8 in | 2 in w/ plate    | #6                         |
-| PDP             |        | 8 in     | 5 in     | 2 in w/ breakers | #6                         |
-| Radio           |        | 2 3/4 in | 3 3/4 in | 1 1/4 in         |                            |
-| VRM             |        | 2 in     | 2 1/2 in | 1 in             | #6                         |
-| PCM             |        | 2 1/4 in | 2 3/4 in | 1 in             | #6                         |
-| RSL (light)     |        | 1 1/2 in | 1 in     | 3 1/4 in         | angle bracket w/ #8        |
-| Circuit Breaker |        | 2 in     | 3 in     | 2 in             | #10 1 in                   |
-| Battery         |        | 7 in     | 2 7/8 in | 6 1/2 in         | N/A                        |
-| Compressor      |        | 6 in     | 2 in     | 6 7/8 in         |                            |
-| Color Sensor    |        | 1 3/4 in | 5/8 in   | 5/8 in           |                            |
+| Compoent        | Weight | Length   | Width    | Height           | Bolt Size | Bolt Length     |
+|-----------------|--------|----------|----------|------------------|-----------|-----------------|
+| Robo Rio        |        | 6 5/8 in | 6 1/8 in | 2 in w/ plate    | #6        |  3/4"           |
+| PDP             |        | 8 in     | 5 in     | 2 in w/ breakers | #6        |  3/4"           |
+| Radio           |        | 2 3/4 in | 3 3/4 in | 1 1/4 in         |           |                 |
+| VRM             |        | 2 in     | 2 1/2 in | 1 in             | #6        |  3/4"           |
+| PCM             |        | 2 1/4 in | 2 3/4 in | 1 in             | #6        |  3/4"           |
+| RSL (light)     |        | 1 1/2 in | 1 in     | 3 1/4 in         | angle bracket w/ #8|        |
+| Circuit Breaker |        | 2 in     | 3 in     | 2 in             | #10 1 in  |                 |
+| Battery         |        | 7 in     | 2 7/8 in | 6 1/2 in         | N/A       |                 |
+| Compressor      |        | 6 in     | 2 in     | 6 7/8 in         |           |                 |
+| Color Sensor    |        | 1 3/4 in | 5/8 in   | 5/8 in           |           |                 |
