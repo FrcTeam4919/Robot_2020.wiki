@@ -19,10 +19,24 @@
 # Pneumatics
 | PCM | Function (what for) | Solenoid Type | Cylinder Size | Pressure | Volume |
 |-----|---------------------|---------------|---------------|----------|--------|
-| 0   | Gear shifter        | 12V, double   |               | 60       |        |
+| 0   | Gear shiftier       | 12V, double   |               | 60       |        |
 | 1   | deploy ball catcher | 12V, double   |               | 60       |        |
 | 2   | deploy ball catcher | 12V, double   |               | 60       |        |
 | 3   |                     |               |               |          |        |
 | 4   |                     |               |               |          |        |
 | 5   |                     |               |               |          |        |
 | 6   |                     |               |               |          |        |
+
+# Control System Components List
+| Compoent        | Weight | Length   | Width    | Height           | Bolt Size                  |
+|-----------------|--------|----------|----------|------------------|----------------------------|
+| Robo Rio        |        | 6 5/8 in | 6 1/8 in | 2 in w/ plate    | #6 1/2 in pan heads        |
+| PDP             |        | 8 in     | 5 in     | 2 in w/ breakers | #6 3/4 in                  |
+| Radio           |        | 2 3/4 in | 3 3/4 in | 1 1/4 in         |                            |
+| VRM             |        | 2 in     | 2 1/2 in | 1 in             | #6 3/4 in                  |
+| PCM             |        | 2 1/4 in | 2 3/4 in | 1 in             | #6 3/4 in                  |
+| RSL (light)     |        | 1 1/2 in | 1 in     | 3 1/4 in         | angle bracket w/ #8 3/4 in |
+| Circuit Breaker |        | 2 in     | 3 in     | 2 in             | #10 1 in                   |
+| Battery         |        | 7 in     | 2 7/8 in | 6 1/2 in         | N/A                        |
+| Compressor      |        | 6 in     | 2 in     | 6 7/8 in         |                            |
+| Color Sensor    |        | 1 3/4 in | 5/8 in   | 5/8 in           |                            |
