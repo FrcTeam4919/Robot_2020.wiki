@@ -36,7 +36,7 @@
 | VRM             |        | 2 in     | 2 1/2 in | 1 in             | #6        | 3/4"            |
 | PCM             |        | 2 1/4 in | 2 3/4 in | 1 in             | #6        | 3/4"            |
 | RSL (light)     |        | 1 1/2 in | 1 in     | 3 1/4 in         | angle bracket w/ #8| 3/4"   |
-| Circuit Breaker |        | 2 in     | 3 in     | 2 in             | #10 1 in  |                 |
+| Circuit Breaker |        | 2 in     | 3 in     | 2 in             | #10       | 1"              |
 | Battery         |        | 7 in     | 2 7/8 in | 6 1/2 in         | N/A       |                 |
 | Compressor      |        | 6 in     | 2 in     | 6 7/8 in         |           |                 |
 | Color Sensor    |        | 1 3/4 in | 5/8 in   | 5/8 in           |           |                 |
