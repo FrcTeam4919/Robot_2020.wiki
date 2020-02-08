@@ -1,4 +1,4 @@
-# PWM
+# Motors
 | PWM           | Functions (what for) | motor controller type | Motor type             | Current                   |
 |---------------|----------------------|-----------------------|------------------------|---------------------------|
 | 0 (off 1PWM)  | Right drive RDRV1   | Victor SPX            | CIM                    |  40A    |
