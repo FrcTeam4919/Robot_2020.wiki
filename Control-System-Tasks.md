@@ -3,11 +3,11 @@
 light, 4 motor controllers (drive), Game elements (Motor Controllers),
  - [X] Gather mounting hardware (nuts and bolts)
  - [X] Create Wiring diagram for signals
- - [ ] Small screws to attach gyro to RoboRio (Buy #4 1/2 in.)
+ - [ ] Small bolts to attach gyro to RoboRio (Buy #4 1/2 in. Bolts)
  - [ ] Wire the boards by following the instructions below
 
 https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/how-to-wire-a-robot.html
 
-- [ ] What is weight and cost of control system components?
-
- - [ ] Attach the boards to the robot
+- [ ] Give boards to programming team to test (Use throttle motors if necessary)
+- [ ] Complete Weight, Cost, and KOP(Y/N) sections of Control Systems Connections
+- [ ] Attach the boards to the robot
