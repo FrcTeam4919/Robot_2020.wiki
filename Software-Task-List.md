@@ -5,5 +5,5 @@
 - [] Check that all devices are flashed 
   - [] Roborios
   - [] Radios
-- [] Setup Lenovo VS code
+- [x] Setup Lenovo VS code
 - [] Set up color sensor logic code
