@@ -1,0 +1,9 @@
+- [] Make autonomous work
+  - [] Make move
+  - [] Make shooter work (aim and fire)
+- [] Attempt to fix gyro (again)
+- [] Check that all devices are flashed 
+  - [] Roborios
+  - [] Radios
+- [] Setup Lenovo VS code
+- [] Set up color sensor logic code
