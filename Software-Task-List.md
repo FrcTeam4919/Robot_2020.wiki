@@ -6,4 +6,4 @@
   - [] Roborios
   - [] Radios
 - [x] Setup Lenovo VS code
-- [x] Set up color sensor logic code
+- [?] Set up color sensor logic code
