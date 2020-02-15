@@ -1,11 +1,11 @@
-- [] Make autonomous work
-  - [] Make move
-  - [] Make shooter work (aim and fire)
-- [] Attempt to fix gyro (again)
-- [] Check that all devices are flashed 
+- [ ] Make autonomous work
+  - [ ] Make move
+  - [ ] Make shooter work (aim and fire)
+- [ ] Attempt to fix gyro (again)
+- [ ] Check that all devices are flashed 
   - [x] Roborios
-  - [] Radios
-- [] Make button board start/stop motors
-- [] Precise controls for positioning the hook
+  - [ ] Radios
+- [ ] Make button board start/stop motors
+- [ ] Precise controls for positioning the hook
 - [x] Setup Lenovo VS code
-- [] Set up color sensor logic code?
+- [ ] Set up color sensor logic code?
