@@ -7,6 +7,7 @@
   - [ ] Fix competition radio not working
 - [ ] Make button board start/stop motors
 - [ ] Precise controls for positioning the hook
+- [ ] Display Robot vision on the dashboard
 - [x] Setup Lenovo VS code
 - [ ] Set up color sensor logic code?
 - [ ] Attempt to fix gyro (again)
