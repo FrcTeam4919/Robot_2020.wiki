@@ -5,5 +5,7 @@
 - [] Check that all devices are flashed 
   - [x] Roborios
   - [] Radios
+- [] Make button board start/stop motors
+- [] Precise controls for positioning the hook
 - [x] Setup Lenovo VS code
-- [?] Set up color sensor logic code
+- [] Set up color sensor logic code?
