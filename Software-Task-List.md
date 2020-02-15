@@ -3,13 +3,13 @@
   - [ ] Make shooter work 
     - [ ] aim
     - [ ] shoot
-- [ ] Check that all devices are flashed 
+- [X] Check that all devices are flashed 
   - [x] Roborios
   - [X] Radios
-  - [ ] Fix competition radio not working
-- [ ] Make button board start/stop motors
-- [ ] Precise controls for positioning the hook
-- [ ] Display Robot vision on the dashboard
+  - [X] Fix competition radio not working
+- [X] Make button board start/stop motors
+- [X] Precise controls for positioning the hook
+- [X] Display Robot vision on the dashboard
 - [x] Setup Lenovo VS code
 - [ ] Set up color sensor logic code?
 - [ ] Attempt to fix gyro (again)
