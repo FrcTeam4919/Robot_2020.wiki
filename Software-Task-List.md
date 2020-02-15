@@ -4,7 +4,8 @@
 - [ ] Attempt to fix gyro (again)
 - [ ] Check that all devices are flashed 
   - [x] Roborios
-  - [ ] Radios
+  - [X] Radios
+  - [ ] Fix competition radio not working
 - [ ] Make button board start/stop motors
 - [ ] Precise controls for positioning the hook
 - [x] Setup Lenovo VS code
