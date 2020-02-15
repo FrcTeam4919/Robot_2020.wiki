@@ -1,7 +1,6 @@
 - [ ] Make autonomous work
   - [ ] Make move
   - [ ] Make shooter work (aim and fire)
-- [ ] Attempt to fix gyro (again)
 - [ ] Check that all devices are flashed 
   - [x] Roborios
   - [X] Radios
@@ -10,3 +9,4 @@
 - [ ] Precise controls for positioning the hook
 - [x] Setup Lenovo VS code
 - [ ] Set up color sensor logic code?
+- [ ] Attempt to fix gyro (again)
