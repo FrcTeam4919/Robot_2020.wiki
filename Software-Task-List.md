@@ -1,8 +1,8 @@
-- [ ] Make autonomous work
-  - [ ] Make move
-  - [ ] Make shooter work 
-    - [ ] aim
-    - [ ] shoot
+- [X] Make autonomous work
+  - [X] Make move
+  - [X] Make shooter work 
+    - [X] aim
+    - [X] shoot
 - [X] Check that all devices are flashed 
   - [x] Roborios
   - [X] Radios
