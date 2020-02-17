@@ -12,6 +12,6 @@
 | Color Sensor    | |Yes |1 |
 | Solenoids       | | |0 (PROBABLE ADDITION)|
 | Victor SP       | | |5 |
-| Vicotr SPX      | | 2/3 Yes|3 |
+| Victor SPX      | | 2/3 Yes|3 |
 | Talon           | | |3 |
 | Camera          | | |1 |
