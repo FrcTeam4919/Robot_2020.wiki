@@ -5,9 +5,9 @@
 | 0 (off 1 PWM) | Right drive RDRV2   | Victor SPX            | CIM                    | 40A    |
 | 1 (off 1 PWM) | Left drive  LDRV1   | Victor SPX            | CIM                    |  40A    |
 | 1 (off 1 PWM) | Left drive  LDRV2   | Victor SPX            | CIM                    |  40A    |
-| 2             | Winch       WNCH    | Victor SPX            | AndyMark Red line 1x   |   40A     |
+| 2 (off 1 PWM) | Winch       WNCH    | Victor SPX            | AndyMark Red line 1x   |   40A     |
 | 3             | Tower arm   TWR     | Victor SPX            | ?                      |   20A     |
-| 4             | Color Wheel CLR     | Victor SPX            | Bane Bots 775Pro 64:1  | 40A      |
+| 2 (off 1 PWM) | winch #2   WNCH2     | Victor SPX            | Bane Bots 775Pro 64:1  | 40A      |
 | 5 (off 1 PWM) | Shooter     SHO1   | Victor SPX            | CIM                    | 40A      |
 | 5 (off 1 PWM) | Shooter     SHO2   | Victor SPX            | CIM                    |   40A    |
 | 6             | Ball Catcher BALL   |      Talon SR         | PGM 1x                 |   20A       |
