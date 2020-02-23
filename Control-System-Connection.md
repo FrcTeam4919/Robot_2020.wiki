@@ -1,20 +1,20 @@
 # Motors
-| PWM           | Functions (what for) | motor controller type | Motor type             | Current                   |
+| PWM           | Functions (what for) | motor controller type | Motor type             | Current/ PDP Port         |
 |---------------|----------------------|-----------------------|------------------------|---------------------------|
-| 0 (off 1PWM)  | Right drive RDRV1   | Victor SPX            | CIM                    |  40A    |
-| 0 (off 1 PWM) | Right drive RDRV2   | Victor SPX            | CIM                    | 40A    |
-| 1 (off 1 PWM) | Left drive  LDRV1   | Victor SPX            | CIM                    |  40A    |
-| 1 (off 1 PWM) | Left drive  LDRV2   | Victor SPX            | CIM                    |  40A    |
-| 2 (off 1 PWM) | Winch       WNCH    | Victor SPX            | AndyMark Red line 1x   |   40A     |
-| 3             | Tower arm   TWR     | Victor SPX            | ?                      |   20A     |
-| 2 (off 1 PWM) | winch #2   WNCH2     | Victor SPX            | Bane Bots 775Pro 64:1  | 40A      |
-| 5 (off 1 PWM) | Shooter     SHO1   | Victor SPX            | CIM                    | 40A      |
-| 5 (off 1 PWM) | Shooter     SHO2   | Victor SPX            | CIM                    |   40A    |
-| 6             | Ball Catcher BALL   |      Talon SR         | PGM 1x                 |   20A       |
-| 7             | Conveyor Belt 1  BLT1   |      Talon SR         |                        |   20A     |
-| 8             | Conveyor Belt 2   BLT2   |      Talon SR         |                        |   20A      |
-| 9             |                         |                       |                        |                           |
-| 10            |                      |                       |                        |                           |
+| 0 (off 1PWM)  | Right drive RDRV1   | Victor SPX            | CIM                    |  40A (13)   |
+| 0 (off 1 PWM) | Right drive RDRV2   | Victor SPX            | CIM                    |  40A (12)   |
+| 1 (off 1 PWM) | Left drive  LDRV1   | Victor SPX            | CIM                    |  40A (14)   |
+| 1 (off 1 PWM) | Left drive  LDRV2   | Victor SPX            | CIM                    |  40A (15)   |
+| 2 (off 1 PWM) | Winch       WNCH    | Victor SP             | AndyMark Red line 1x   |  40A ( 2 )  |
+| 3             | Tower arm   TWR     | Victor SP             | ?                      |  20A ( 9 )  |
+| 2 (off 1 PWM) | winch #2   WNCH2    | Victor SP             | Bane Bots 775Pro 64:1  |  40A ( 3 )  |
+| 5 (off 1 PWM) | Shooter     SHO1    | Victor SP             | CIM                    |  40A ( 0 )  |
+| 5 (off 1 PWM) | Shooter     SHO2    | Victor SP             | CIM                    |  40A ( 1 )  |
+| 6             | Ball Catcher BALL   |      Talon SR         | PGM 1x                 |  20A ( 8 )  |
+| 7             | Conveyor Belt 1  BLT1 | Talon SR            |                        |  20A ( 6 )  |
+| 8             | Conveyor Belt 2   BLT2   |      Talon SR    |                        |  20A ( 7 )  |
+| 9             |                     |                       |                        |         |
+| 10            |                     |                       |                        |         |
 
 # Control System Components List    
 | Component       | Weight | Length   | Width    | Height           | Bolt Size        | Drill Size |Cost|KOP?|
