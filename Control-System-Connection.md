@@ -18,6 +18,7 @@
 
 # Control System Components List    
 | Component       | Weight | Length   | Width    | Height           | Bolt Size        | Drill Size |Cost|KOP?|
+
 |-----------------|--------|----------|----------|------------------|---------------------|------------|---|---|
 | Robo Rio        | N/A    | 6 5/8 in | 6 1/8 in | 2 in w/ plate    | #6 3/4 in           | 5/32       | | |
 | PDP             | N/A    | 8 in     | 5 in     | 2 in w/ breakers | #6 3/4 in           | 5/32       | | |
