@@ -7,12 +7,11 @@
 | 1 (off 1 PWM) | Left drive  LDRV2   | Victor SPX            | CIM                    |  40A (15)   |
 | 2 (off 1 PWM) | Winch       WNCH    | Victor SP             | AndyMark Red line 1x   |  40A ( 2 )  |
 | 3             | Tower arm   TWR     | Victor SP             | ?                      |  20A ( 9 )  |
-| 2 (off 1 PWM) | winch #2   WNCH2    | Victor SP             | Bane Bots 775Pro 64:1  |  40A ( 3 )  |
 | 5 (off 1 PWM) | Shooter     SHO1    | Victor SP             | CIM                    |  40A ( 0 )  |
 | 5 (off 1 PWM) | Shooter     SHO2    | Victor SP             | CIM                    |  40A ( 1 )  |
-| 6             | Ball Catcher BALL   |      Talon SR         | PGM 1x                 |  20A ( 8 )  |
-| 7             | Conveyor Belt 1  BLT1 | Talon SR            |                        |  20A ( 6 )  |
-| 8             | Conveyor Belt 2   BLT2   |      Talon SR    |                        |  20A ( 7 )  |
+| 6             | Ball Catcher BALL   |      Spark            | PGM 1x                 |  20A ( 8 )  |
+| 7             | Conveyor Belt 1  BLT1 | Spark               |                        |  20A ( 6 )  |
+| 8             | Conveyor Belt 2   BLT2   |      Spark       |                        |  20A ( 7 )  |
 | 9             |                     |                       |                        |         |
 | 10            |                     |                       |                        |         |
 
