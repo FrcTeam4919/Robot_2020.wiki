@@ -6,4 +6,4 @@
 
 No info yet on ADXL345 or ADXRS622 Gyros
 
-[ADIS16448](https://wiki.analog.com/first/adis16448_imu_frc/java)
+[ADIS16448](https://wiki.analog.com/first/adis16448_imu_frc)
